@@ -1,2 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke="#1950a5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-<path d="M2 23h6l4-10 5 15 6-24 5 19 4-7 3 7h3"/><path stroke="#16857e" d="M3 32q8-5 16 0t18 0"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+<title>徐</title>
+<path fill="#ad392d" d="M6 2 47 1.5 73 2Q78 2 78 7L77.5 43 78 73Q78 78 73 78L42 77.6 6 78Q2 78 2 73L2.5 41 2 7Q2 2 6 2Z"/>
+<g fill="none" stroke="#fffaf1" stroke-width="4.6" stroke-linecap="square" stroke-linejoin="round">
+<path d="M26 12Q21 20 10.5 26 M27 30Q19 41 10 46 M19.5 41 19 68"/>
+<path d="M32 29Q41 24 50 11Q58 22 69.5 28 M39 32 62 31.5 M32 43.5 69 43 M51 33 51 64Q51 68 47 68L42 68 M40 52Q36 60 30 64 M61 52 69 64"/>
+</g></svg>

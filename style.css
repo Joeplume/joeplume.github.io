@@ -7,7 +7,7 @@ a:hover,a:focus-visible{text-decoration:underline}
 header,footer,.brand,nav,.links{display:flex;align-items:center;gap:25px}
 header,footer{justify-content:space-between}
 header{height:86px;border-bottom:1px solid var(--line)}
-.brand{gap:12px;font:600 21px var(--serif);color:var(--ink);letter-spacing:-.55px}
+.brand{gap:10px;font:normal 24px var(--serif);color:var(--ink);letter-spacing:-.7px;white-space:nowrap}
 nav{gap:34px}nav a{font-size:15px;color:var(--ink);font-weight:500}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.18;letter-spacing:-.027em}
@@ -22,7 +22,7 @@ p{color:var(--text);margin:12px 0 16px;max-width:68ch}
 .label{font:600 12px/1.6 'Segoe UI',Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--blue)}
 .links{gap:8px 24px;flex-wrap:wrap}
 .links a,.areas a,footer{font-size:15px}
-.intro .links{margin-top:25px}
+.intro .links{margin-top:17px}
 .block{border-top:1px solid var(--line);padding:48px 0 54px;display:grid;grid-template-columns:24% auto;gap:3%}
 .areas{display:grid;grid-template-columns:1fr 1fr;gap:7%}
 .papers article+article{border-top:1px solid var(--line);padding-top:30px;margin-top:30px}
@@ -108,3 +108,18 @@ figure.toc{margin:26px 0 30px;max-width:100%}
 .feature .label{letter-spacing:.06em}
 .papers .toc{max-width:400px}
 @media(max-width:740px){.feature article,.feature article+article{grid-template-columns:1fr;gap:16px}.feature article .toc{max-width:450px}.feature h3{font-size:22px}.feature .label{font-size:11px}}
+
+.brand:lang(zh-CN){letter-spacing:.06em;font-size:22px}
+.brand:hover{text-decoration:none}
+.contact{display:inline-flex;align-items:center;gap:8px;font:500 16px/1.55 'Segoe UI',Arial,sans-serif;letter-spacing:0}
+.contact svg{flex:none}
+footer .contact{font-size:15px}
+footer a:last-child{margin-left:auto}
+footer{flex-wrap:wrap}
+@media(max-width:720px){
+  footer{gap:15px}
+  footer .contact{flex-basis:100%}
+  .contact{font-size:15px}
+  .brand,.brand:lang(zh-CN){font-size:21px}
+  .brand img{width:30px;height:30px}
+}
