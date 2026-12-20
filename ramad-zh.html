@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RAMAD | 徐郭海林</title>
+<meta name="description" content="RAMAD 将实验设计与光谱分析相结合，用于水产养殖药物检测。">
+<meta property="og:title" content="RAMAD | 徐郭海林">
+<meta property="og:description" content="RAMAD 将实验设计与光谱分析相结合，用于水产养殖药物检测。">
+<meta property="og:url" content="https://joeplume.github.io/ramad-zh.html">
+<meta property="og:image" content="https://joeplume.github.io/ramad-toc.png">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://joeplume.github.io/ramad-zh.html">
+<link rel="alternate" hreflang="en" href="https://joeplume.github.io/ramad.html">
+<link rel="alternate" hreflang="zh-CN" href="https://joeplume.github.io/ramad-zh.html">
+<link rel="alternate" hreflang="x-default" href="https://joeplume.github.io/ramad.html">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"RAMAD | 徐郭海林","description":"RAMAD 将实验设计与光谱分析相结合，用于水产养殖药物检测。","url":"https://joeplume.github.io/ramad-zh.html","inLanguage":"zh-CN","author":{"@type":"Person","@id":"https://joeplume.github.io/#person","name":"Guohailin Xu","alternateName":"徐郭海林","givenName":"Guohailin","familyName":"Xu","url":"https://joeplume.github.io/","sameAs":["https://github.com/Joeplume"],"affiliation":{"@type":"CollegeOrUniversity","name":"Nanjing University"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Jiangsu University"},{"@type":"CollegeOrUniversity","name":"Nanjing Tech University"}],"knowsAbout":["AI for Science","Microplastics","Environmental modelling","Raman spectroscopy","Scientific information extraction","Environmental risk assessment","Policy evaluation","Microplastics in soil, sediment and water"]},"about":{"@type":"ScholarlyArticle","name":"RAMAD: From LLM-Assisted Experimental Design to Physics-Motivated Modeling of Low-SNR SERS Analysis for Aquaculture Drug Detection","url":"https://doi.org/10.1021/acs.analchem.6c02156","identifier":"10.1021/acs.analchem.6c02156","author":[{"@type":"Person","name":"Guohailin Xu"},{"@type":"Person","name":"Xinyi Wang"},{"@type":"Person","name":"Mengwei Chen"},{"@type":"Person","name":"Futian Ren"},{"@type":"Person","name":"Fan Liu"},{"@type":"Person","name":"Shan Chen"},{"@type":"Person","name":"Jingwen Chen"},{"@type":"Person","name":"Lei Huang"},{"@type":"Person","name":"Yimin Fang"}],"isPartOf":{"@type":"Periodical","name":"Analytical Chemistry"}}}</script>
+<script defer src="switch.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">跳至正文</a>
+<header><a class="brand" href="zh.html"><img src="mark.svg" width="37" height="37" alt="">徐郭海林</a>
+<nav aria-label="主导航"><a href="zh.html">首页</a><a href="research-zh.html" class="parent">研究方向</a><a href="publications-zh.html">论文</a><a href="education-zh.html">学术经历</a><a href="resources-zh.html">开放资源</a></nav>
+<a class="language" lang="en" hreflang="en" href="ramad.html">English</a></header>
+<main id="main"><article class="notes"><a href="publications-zh.html#Xu2026RAMAD">← 返回代表论文</a>
+<div class="label">研究介绍 &nbsp; / &nbsp; Analytical Chemistry · 2026</div>
+<h1>RAMAD</h1>
+<p class="lead">当拉曼光谱的特征峰难以辨认时，还能识别水产养殖药物并估计其浓度吗？</p>
+<figure class="toc"><a href="ramad-toc.png" target="_blank" rel="noopener" aria-label="查看原图 · Xu et al., 2026"><img src="ramad-toc.png" alt="RAMAD 结合实验设计、SERS 测量、光谱增强和药物预测。" width="992" height="530" loading="lazy"></a><figcaption><a href="https://doi.org/10.1021/acs.analchem.6c02156">图文摘要 · Xu et al., 2026 ↗</a></figcaption></figure>
+<h2 id="assistant">大语言模型做什么？</h2>
+<p>我们将文献检索与大语言模型结合，帮助研究者规划表面增强拉曼散射（SERS）实验、解释光谱并调整实验条件。论文的补充材料中收录了具体的对话示例。</p>
+<h2 id="model">如何估计药物浓度？</h2>
+<p>药物识别和浓度预测由另一个模型 CGANet 完成。为了扩充有限的训练数据，我们开发了非线性数据增强方法 NLMixup，在生成训练样本时考虑光谱随浓度的变化，以及多种组分混合时的光谱特征。</p>
+<h2 id="reproduce">哪些结果可以复现？</h2>
+<p><a href="https://github.com/Joeplume/ramad#evaluate-cganet">CGANet 运行说明</a>介绍了怎样用已保存的模型复算内部测试集上的结果。如果想评估模型对新实验批次的预测能力，需要另行按批次划分数据。仓库分别说明了这两种操作。</p>
+<div class="links"><a href="https://github.com/Joeplume/ramad">查看代码 ↗</a><a href="https://doi.org/10.5281/zenodo.23099119">模型与数据 ↗</a></div>
+<aside id="citation"><div class="label">原始论文</div>
+
+<h3 lang="en"><a href="https://doi.org/10.1021/acs.analchem.6c02156">RAMAD: From LLM-Assisted Experimental Design to Physics-Motivated Modeling of Low-SNR SERS Analysis for Aquaculture Drug Detection</a></h3><p class="authors"><strong>Guohailin Xu</strong>, Xinyi Wang, Mengwei Chen, Futian Ren, Fan Liu, Shan Chen, Jingwen Chen, Lei Huang, Yimin Fang</p>
+<p><i>Analytical Chemistry</i> 98 (2026), 35313–35326 · <a href="https://doi.org/10.1021/acs.analchem.6c02156">10.1021/acs.analchem.6c02156</a></p><a href="resources-zh.html">复现资源 →</a></aside></article></main>
+<footer><a href="https://github.com/Joeplume">GitHub · Joeplume ↗</a><a href="#top">回到顶部 ↑</a></footer>
+</body>
+</html>
